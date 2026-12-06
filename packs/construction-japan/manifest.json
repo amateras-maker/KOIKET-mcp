@@ -1,0 +1,219 @@
+{
+  "id": "construction-japan",
+  "version": "0.1.0",
+  "discipline": "Construction management",
+  "region": "japan",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 50,
+  "standards": "Japan-oriented naming and example scale; no JIS edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "60119f829d9ce1e69f043b5ea6f6b71755f8ee092aa7384b5c5fa7a8d93a46f6",
+  "files": [
+    {
+      "path": "parts/construction-japan/earthwork/excavation-edge.dxf",
+      "bytes": 711,
+      "sha256": "fb7ef8f5a62f544c3069d5a47df6bb46ea02dd8ba55394cf2c1707d5f23c1257"
+    },
+    {
+      "path": "parts/construction-japan/inspection/inspection-mark.dxf",
+      "bytes": 469,
+      "sha256": "d90ed41bef13f0d468fa021e3b82da92be22b7280d9c108280db438061447d02"
+    },
+    {
+      "path": "parts/construction-japan/reinforcement/rebar-grid.dxf",
+      "bytes": 975,
+      "sha256": "0e0fd7f76f92aa1cfe1c4943c4216e8ed7b93f8331b9ab549db473efdd600168"
+    },
+    {
+      "path": "parts/construction-japan/safety/work-zone.dxf",
+      "bytes": 610,
+      "sha256": "d234b1c273c9090465707fbdce183f62060d79d7802e823003919909235f7b3d"
+    },
+    {
+      "path": "parts/construction-japan/survey/level-datum.dxf",
+      "bytes": 465,
+      "sha256": "8bf3f9f6e69e47b9d6f57b62b9425be0babcbc964955d9ae231964e939ec5b59"
+    },
+    {
+      "path": "parts/construction-japan/survey/survey-point.dxf",
+      "bytes": 451,
+      "sha256": "a851579f9a4cdc62f5c759d591a1bacf7398963f0020e326665b2a2fe87f50db"
+    },
+    {
+      "path": "parts/construction-japan/temporary/scaffold-bay.dxf",
+      "bytes": 709,
+      "sha256": "083b110aef505a9fc67cb5eb155a4c2e7e3e2e75be15a9331fdb3c6727a8de50"
+    },
+    {
+      "path": "parts/construction-japan/temporary/site-fence.dxf",
+      "bytes": 785,
+      "sha256": "4b4457c2d32c8d929a2373683d0bc68037a6193bf3d9af56a81ed406be4f5a8b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1231,
+      "sha256": "d09ab80618a88245531211299f0193eb2b69a256bded296388273464bd619455"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3975,
+      "sha256": "187aa9c68007c9bcb6fbdc1255d2a741dec41bad01acf0748fec2df6cc56e96c"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 885,
+      "sha256": "1340a9fbdeed32010e0ab3b8ebd66bc128508e38e52920dd78df19c925ad192b"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/construction-japan/survey/survey-point.dxf",
+      "sha256": "a851579f9a4cdc62f5c759d591a1bacf7398963f0020e326665b2a2fe87f50db",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -150,
+        -150,
+        150,
+        150
+      ],
+      "purpose": "Schematic survey control point",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/temporary/scaffold-bay.dxf",
+      "sha256": "083b110aef505a9fc67cb5eb155a4c2e7e3e2e75be15a9331fdb3c6727a8de50",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1800,
+        1000
+      ],
+      "purpose": "Schematic scaffold bay",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/temporary/site-fence.dxf",
+      "sha256": "4b4457c2d32c8d929a2373683d0bc68037a6193bf3d9af56a81ed406be4f5a8b",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        2000,
+        100
+      ],
+      "purpose": "Schematic temporary fence",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/earthwork/excavation-edge.dxf",
+      "sha256": "fb7ef8f5a62f544c3069d5a47df6bb46ea02dd8ba55394cf2c1707d5f23c1257",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        2000,
+        200
+      ],
+      "purpose": "Schematic excavation edge",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/reinforcement/rebar-grid.dxf",
+      "sha256": "0e0fd7f76f92aa1cfe1c4943c4216e8ed7b93f8331b9ab549db473efdd600168",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        1200
+      ],
+      "purpose": "Schematic reinforcement grid",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/safety/work-zone.dxf",
+      "sha256": "d234b1c273c9090465707fbdce183f62060d79d7802e823003919909235f7b3d",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "purpose": "Schematic work-zone boundary",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/inspection/inspection-mark.dxf",
+      "sha256": "d90ed41bef13f0d468fa021e3b82da92be22b7280d9c108280db438061447d02",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -120,
+        -120,
+        120,
+        120
+      ],
+      "purpose": "Schematic inspection marker",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-japan/survey/level-datum.dxf",
+      "sha256": "8bf3f9f6e69e47b9d6f57b62b9425be0babcbc964955d9ae231964e939ec5b59",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -100,
+        0,
+        100,
+        180
+      ],
+      "purpose": "Schematic level datum",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}

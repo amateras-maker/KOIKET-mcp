@@ -1,0 +1,219 @@
+{
+  "id": "architecture-international",
+  "version": "0.1.0",
+  "discipline": "Architectural design",
+  "region": "international",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 100,
+  "standards": "International-oriented naming and example scale; there is no single universal international standard, and no ISO/IEC edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "7ee24b3fc082ebb7c5def6f427ce282fabce326ab0a3fa0fe9eca4311dba1ba5",
+  "files": [
+    {
+      "path": "parts/architecture-international/annotations/grid-cross.dxf",
+      "bytes": 446,
+      "sha256": "d7870c1ae69a4bce6d80d4b2106869885eca042051b2ae4ca2e012c917bd01f8"
+    },
+    {
+      "path": "parts/architecture-international/annotations/section-marker.dxf",
+      "bytes": 533,
+      "sha256": "ac10d9234a47705ecb220554b7e83c760973c69fe5b5a1c4c165b3f91468a5e0"
+    },
+    {
+      "path": "parts/architecture-international/circulation/stair-1000.dxf",
+      "bytes": 1116,
+      "sha256": "effa1b2a41005ce1c83011d7ad6d6c29be51b60186e3ac45948ba4e746b8a4ce"
+    },
+    {
+      "path": "parts/architecture-international/fixtures/basin-600.dxf",
+      "bytes": 619,
+      "sha256": "ecbc607b998210cfee94c8eeb36e2e3a0d0108e4cb16dda3768e43f3f710f566"
+    },
+    {
+      "path": "parts/architecture-international/openings/door-900.dxf",
+      "bytes": 394,
+      "sha256": "f3fd9357f946431cc784d9f1985daa79a9fe5c92443890d37464fc7e9f471499"
+    },
+    {
+      "path": "parts/architecture-international/openings/window-1200.dxf",
+      "bytes": 622,
+      "sha256": "93602d0a6dc9a22484a4213146c67c24e4540e8d9c19b276caec4b5803d95eb3"
+    },
+    {
+      "path": "parts/architecture-international/sections/wall-section.dxf",
+      "bytes": 820,
+      "sha256": "451f7cd875afe75e8246e1c90449b3abad9d0e56f13214d2be54c7ceaed8a23c"
+    },
+    {
+      "path": "parts/architecture-international/structure/column-300.dxf",
+      "bytes": 708,
+      "sha256": "bc0809580642cd43280434c12077ca59d7d9b991497b66241b00fbec80220c1d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1322,
+      "sha256": "6d4751f8297079ecff10e1a8d7f11ba24213ea1cf61696ea74fa1fd64618dd9b"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3875,
+      "sha256": "fc68fac3f73d2c3d4157635b54b798545153e5e043bd11f24fb064d3ed39c98e"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 956,
+      "sha256": "84dcd9ba0784cf1d72f643b9d8ac3cca5b33e7a7c28edff14fced5f8fad353b7"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/architecture-international/openings/door-900.dxf",
+      "sha256": "f3fd9357f946431cc784d9f1985daa79a9fe5c92443890d37464fc7e9f471499",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        900,
+        900
+      ],
+      "purpose": "Conceptual 900 mm door and swing",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/openings/window-1200.dxf",
+      "sha256": "93602d0a6dc9a22484a4213146c67c24e4540e8d9c19b276caec4b5803d95eb3",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        100
+      ],
+      "purpose": "Conceptual 1200 mm opening",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/circulation/stair-1000.dxf",
+      "sha256": "effa1b2a41005ce1c83011d7ad6d6c29be51b60186e3ac45948ba4e746b8a4ce",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1000,
+        2000
+      ],
+      "purpose": "Schematic stair in plan",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/fixtures/basin-600.dxf",
+      "sha256": "ecbc607b998210cfee94c8eeb36e2e3a0d0108e4cb16dda3768e43f3f710f566",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        600,
+        450
+      ],
+      "purpose": "Schematic wash basin",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/annotations/grid-cross.dxf",
+      "sha256": "d7870c1ae69a4bce6d80d4b2106869885eca042051b2ae4ca2e012c917bd01f8",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -500,
+        -500,
+        500,
+        500
+      ],
+      "purpose": "Grid intersection marker",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/sections/wall-section.dxf",
+      "sha256": "451f7cd875afe75e8246e1c90449b3abad9d0e56f13214d2be54c7ceaed8a23c",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1000,
+        200
+      ],
+      "purpose": "Conceptual wall section",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/annotations/section-marker.dxf",
+      "sha256": "ac10d9234a47705ecb220554b7e83c760973c69fe5b5a1c4c165b3f91468a5e0",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -100,
+        -100,
+        400,
+        100
+      ],
+      "purpose": "Conceptual section marker",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-international/structure/column-300.dxf",
+      "sha256": "bc0809580642cd43280434c12077ca59d7d9b991497b66241b00fbec80220c1d",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        300,
+        300
+      ],
+      "purpose": "Conceptual 300 mm square column",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}

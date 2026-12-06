@@ -1,0 +1,32 @@
+[package]
+name = "koiket-tools"
+version = "2.0.0"
+description = "KOIKET command line client and MCP server"
+edition = "2021"
+
+# Not part of the app's build: these small executables are built separately and
+# bundled next to koiket.exe.
+[workspace]
+
+[[bin]]
+name = "koiket-cli"
+path = "src/cli.rs"
+
+[[bin]]
+name = "koiket-mcp"
+path = "src/mcp.rs"
+
+[lib]
+name = "koiket_client"
+path = "src/client.rs"
+
+[dependencies]
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_Console", "Win32_System_IO", "Win32_System_Pipes", "Win32_System_Threading"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

@@ -1,0 +1,219 @@
+{
+  "id": "construction-international",
+  "version": "0.1.0",
+  "discipline": "Construction management",
+  "region": "international",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 100,
+  "standards": "International-oriented naming and example scale; there is no single universal international standard, and no ISO/IEC edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "8417ac3d5463269cec80ba6595ab5406c35aef3404d6dbec75546f19952425a6",
+  "files": [
+    {
+      "path": "parts/construction-international/earthwork/excavation-edge.dxf",
+      "bytes": 718,
+      "sha256": "d7ca32a885d6e74aded87f21ec288b2202528232eead9edb4cdd62ccaa8686a6"
+    },
+    {
+      "path": "parts/construction-international/inspection/inspection-mark.dxf",
+      "bytes": 473,
+      "sha256": "35e6b54a980a04530dc98de42b8b476c7e022708d3b5b0c6e016fad6608364a5"
+    },
+    {
+      "path": "parts/construction-international/reinforcement/rebar-grid.dxf",
+      "bytes": 986,
+      "sha256": "7df200a52f6536777974c44a551180371b6d9101393e92a1e5e9249d37de13ac"
+    },
+    {
+      "path": "parts/construction-international/safety/work-zone.dxf",
+      "bytes": 616,
+      "sha256": "144d3d758b1ec3fa29d371eb77fc620b946713b9be3a774e1b32c0e85943f0b9"
+    },
+    {
+      "path": "parts/construction-international/survey/level-datum.dxf",
+      "bytes": 469,
+      "sha256": "abcee08a1ba7d2ad8f04866d312e94a54e83297490526d660420675c596e97e8"
+    },
+    {
+      "path": "parts/construction-international/survey/survey-point.dxf",
+      "bytes": 455,
+      "sha256": "1e883323b9fd5f23116ed08aa0dd89a39eda3acbe7d2b46ef704a1db4c0cc8cb"
+    },
+    {
+      "path": "parts/construction-international/temporary/scaffold-bay.dxf",
+      "bytes": 716,
+      "sha256": "5cfcd3acfdf9113f77e0241a6f11eeb99d4ab93cffbc1dbb164599517fb0b6af"
+    },
+    {
+      "path": "parts/construction-international/temporary/site-fence.dxf",
+      "bytes": 793,
+      "sha256": "eeaab55608301ed355689afa3b15282970937bfd97a5dac502de7bd252b00774"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1325,
+      "sha256": "6e9b7f7476f131606e525dc94c3408cf7e1b2cff0fdcf8af3f655375f6bca51d"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3987,
+      "sha256": "3366d1aacc02603f1cb24b895bbf444ab218ca7a7e0c733908d1f1b4f78bdf2f"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 962,
+      "sha256": "8cedc3990a110078f7d852d081f9834eeebd8398dba3be668cf62222d922d00b"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/construction-international/survey/survey-point.dxf",
+      "sha256": "1e883323b9fd5f23116ed08aa0dd89a39eda3acbe7d2b46ef704a1db4c0cc8cb",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -150,
+        -150,
+        150,
+        150
+      ],
+      "purpose": "Schematic survey control point",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/temporary/scaffold-bay.dxf",
+      "sha256": "5cfcd3acfdf9113f77e0241a6f11eeb99d4ab93cffbc1dbb164599517fb0b6af",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1800,
+        1000
+      ],
+      "purpose": "Schematic scaffold bay",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/temporary/site-fence.dxf",
+      "sha256": "eeaab55608301ed355689afa3b15282970937bfd97a5dac502de7bd252b00774",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        2000,
+        100
+      ],
+      "purpose": "Schematic temporary fence",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/earthwork/excavation-edge.dxf",
+      "sha256": "d7ca32a885d6e74aded87f21ec288b2202528232eead9edb4cdd62ccaa8686a6",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        2000,
+        200
+      ],
+      "purpose": "Schematic excavation edge",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/reinforcement/rebar-grid.dxf",
+      "sha256": "7df200a52f6536777974c44a551180371b6d9101393e92a1e5e9249d37de13ac",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        1200
+      ],
+      "purpose": "Schematic reinforcement grid",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/safety/work-zone.dxf",
+      "sha256": "144d3d758b1ec3fa29d371eb77fc620b946713b9be3a774e1b32c0e85943f0b9",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "purpose": "Schematic work-zone boundary",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/inspection/inspection-mark.dxf",
+      "sha256": "35e6b54a980a04530dc98de42b8b476c7e022708d3b5b0c6e016fad6608364a5",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -120,
+        -120,
+        120,
+        120
+      ],
+      "purpose": "Schematic inspection marker",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/construction-international/survey/level-datum.dxf",
+      "sha256": "abcee08a1ba7d2ad8f04866d312e94a54e83297490526d660420675c596e97e8",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -100,
+        0,
+        100,
+        180
+      ],
+      "purpose": "Schematic level datum",
+      "suggested_scale_denominator": 100,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}

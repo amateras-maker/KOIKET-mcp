@@ -1,0 +1,193 @@
+format_version = 1
+
+[application]
+language = "en"
+
+[application.theme]
+gui = "#252528"
+drawing = "#000000"
+shadowStart = "#6b35ac"
+shadowEnd = "#291348"
+selection = "#0a84ff"
+selectionRange = "#ff0000"
+prediction = "#ff00ff"
+assistColor = "#0a84ff"
+assistWidthMm = 0.26
+assistLineType = 3
+
+[application.controls]
+middlePan = true
+rightPan = true
+reverseWheel = false
+
+[application.controls.shortcuts]
+"select" = "y"
+"line" = "l"
+"rect" = "b"
+"circle" = "c"
+"circle2" = "Ctrl+Alt+Shift+2"
+"circle3" = "Ctrl+Alt+Shift+3"
+"arc3" = "a"
+"arccse" = "Ctrl+Alt+Shift+A"
+"point" = "."
+"text" = "t"
+"dim" = "d"
+"fillet" = "r"
+"parallel" = "Shift+P"
+"fill" = "Shift+H"
+"cut" = "Ctrl+Alt+Shift+X"
+"envelope" = "q"
+"move" = "m"
+"copy" = "Ctrl+Alt+Shift+C"
+"rotate" = "Ctrl+Alt+Shift+R"
+"mirror" = "Ctrl+Alt+Shift+M"
+"split" = "Ctrl+Alt+Shift+S"
+"join" = "Ctrl+Alt+Shift+J"
+"boxIn" = "Ctrl+Alt+Shift+I"
+"boxTouch" = "Ctrl+Alt+Shift+T"
+"groupSelect" = "Ctrl+Alt+Shift+G"
+"dedupe" = "Ctrl+Alt+Shift+D"
+"undo" = "Ctrl+Z"
+"redo" = "Ctrl+Y"
+"delete" = "Delete"
+"deleteBackspace" = "Backspace"
+"fit" = "f"
+"lock" = "Ctrl+Alt+Shift+L"
+"unlock" = "Ctrl+Alt+Shift+U"
+"group" = "Ctrl+Alt+Shift+1"
+"ungroup" = "Ctrl+Alt+Shift+4"
+"ungroupAll" = "Ctrl+Alt+Shift+5"
+"front" = "Ctrl+Alt+Shift+F"
+"back" = "Ctrl+Alt+Shift+B"
+"filter" = "Ctrl+Alt+Shift+6"
+"snapIntersection" = "Ctrl+Alt+Shift+7"
+"snapEndpoint" = "Ctrl+Alt+Shift+8"
+"snapMidpoint" = "Ctrl+Alt+Shift+9"
+"snapCenter" = "Ctrl+Alt+Shift+0"
+"snapFoot" = "Ctrl+Alt+Shift+E"
+"snapOnLine" = "Ctrl+Alt+Shift+O"
+"snapPoint" = "Ctrl+Alt+Shift+P"
+"snapGrid" = "Ctrl+Alt+Shift+K"
+"newDrawing" = "Ctrl+Alt+Shift+N"
+"openDrawing" = "Ctrl+Alt+Shift+W"
+"saveDrawing" = "Ctrl+Alt+Shift+V"
+"saveAs" = "Ctrl+Alt+Shift+Z"
+"openDxf" = "Ctrl+Alt+Shift+Minus"
+"saveDxf" = "Ctrl+Alt+Shift+Equal"
+"openJww" = "Ctrl+Alt+Shift+BracketLeft"
+"saveJww" = "Ctrl+Alt+Shift+BracketRight"
+"exit" = "Ctrl+Alt+Shift+Semicolon"
+"partsInsert" = "Ctrl+Alt+Shift+H"
+"partsRegister" = "Ctrl+Alt+Shift+Q"
+"partsManage" = "Ctrl+Alt+Shift+Y"
+"partsCut" = "Ctrl+X"
+"partsPaste" = "Ctrl+V"
+"cliToggle" = "Shift+C"
+"cliTab" = "Shift+T"
+
+[application.snap]
+endpoint = true
+midpoint = false
+intersection = true
+center = false
+foot = false
+onLine = false
+grid = false
+point = true
+
+[drawing]
+coordinate_unit = "mm"
+scaleDenom = 100
+currentLayer = 0
+colors = [{name = "Black", argb = 4278190080}, {name = "Red", argb = 4294901760}, {name = "Green", argb = 4278255360}, {name = "Blue", argb = 4278190335}, {name = "Yellow", argb = 4294967040}, {name = "Pink", argb = 4294902015}, {name = "Cyan", argb = 4278255615}, {name = "White", argb = 4294967295}, {name = "Orange", argb = 4294934528}]
+lineWidths = [0.13, 0.18, 0.25, 0.35, 0.5, 0.7, 1.0]
+lineTypes = []
+removedLineTypes = []
+
+[drawing.grid]
+visible = false
+spacing = 100
+color = "#242424"
+lineWidth = 0.13
+lineType = 1
+
+[drawing.defaults]
+color = 1
+lineType = 1
+lineWidth = 0.13
+
+[drawing.layerGroups."0"]
+name = "INT-C"
+scaleDenom = 100
+
+[[drawing.layers]]
+name = "INT-C-EXISTING"
+group = 0
+number = 0
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-NEW"
+group = 0
+number = 1
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-DEMOLITION"
+group = 0
+number = 2
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-TEMPORARY"
+group = 0
+number = 3
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-SURVEY"
+group = 0
+number = 4
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-EARTHWORK"
+group = 0
+number = 5
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-REBAR"
+group = 0
+number = 6
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-SAFETY"
+group = 0
+number = 7
+visible = true
+selectable = true
+locked = false
+
+[[drawing.layers]]
+name = "INT-C-INSPECTION"
+group = 0
+number = 8
+visible = true
+selectable = true
+locked = false

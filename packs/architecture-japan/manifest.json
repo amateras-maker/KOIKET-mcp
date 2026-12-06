@@ -1,0 +1,219 @@
+{
+  "id": "architecture-japan",
+  "version": "0.1.0",
+  "discipline": "Architectural design",
+  "region": "japan",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 50,
+  "standards": "Japan-oriented naming and example scale; no JIS edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "6170fc76181f96915deb447ad7a29fdff5ed922d637cfe3639e2f0de3ac94515",
+  "files": [
+    {
+      "path": "parts/architecture-japan/annotations/grid-cross.dxf",
+      "bytes": 442,
+      "sha256": "bf2ba0dd627593922892fcf28098709e76b8b356f67879d4301d435dfe9b754b"
+    },
+    {
+      "path": "parts/architecture-japan/annotations/section-marker.dxf",
+      "bytes": 528,
+      "sha256": "4d5c20c54a0f3a485328399339f130bcc57aa727db7a0c68d3431cdc9ff9fe2d"
+    },
+    {
+      "path": "parts/architecture-japan/circulation/stair-1000.dxf",
+      "bytes": 1104,
+      "sha256": "723e14af7cc1372ba9a388d05ec962faf92acdcdda2e16428056d481cc1e5642"
+    },
+    {
+      "path": "parts/architecture-japan/fixtures/basin-600.dxf",
+      "bytes": 613,
+      "sha256": "a824be08be88eacdb87be88ab6057f6a28a357ead6b479cd64008f8994526015"
+    },
+    {
+      "path": "parts/architecture-japan/openings/door-900.dxf",
+      "bytes": 391,
+      "sha256": "35e846543da53e26c19c794e04726fa463076e9d67bd9291764793f8b9d25944"
+    },
+    {
+      "path": "parts/architecture-japan/openings/window-1200.dxf",
+      "bytes": 616,
+      "sha256": "a69a7401cb0577f9e4d3f18f7750d0cbe0579c3290752b952b9adc73518846fe"
+    },
+    {
+      "path": "parts/architecture-japan/sections/wall-section.dxf",
+      "bytes": 811,
+      "sha256": "64babb8f4a88e88cddd33ca2da1fbcaf88cd0f08b9923b465b48d7cc0f372c68"
+    },
+    {
+      "path": "parts/architecture-japan/structure/column-300.dxf",
+      "bytes": 701,
+      "sha256": "f9925101db7aa8b32f4e678a08ac927a594277bf34444633060331daad0f1a01"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1228,
+      "sha256": "ec25cf104a4e26c7a05381153b3424a3e494be966c540719320f8d20ac2c5050"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3864,
+      "sha256": "71a3fff7daf895c0e72a467fe63cbae53ad8ec1f3b90718588d317c90dcc8f74"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 879,
+      "sha256": "43c584cfefed4fa11cd93df533dd8da774dba33d189ec2cffd02854651d397ce"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/architecture-japan/openings/door-900.dxf",
+      "sha256": "35e846543da53e26c19c794e04726fa463076e9d67bd9291764793f8b9d25944",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        900,
+        900
+      ],
+      "purpose": "Conceptual 900 mm door and swing",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/openings/window-1200.dxf",
+      "sha256": "a69a7401cb0577f9e4d3f18f7750d0cbe0579c3290752b952b9adc73518846fe",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1200,
+        100
+      ],
+      "purpose": "Conceptual 1200 mm opening",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/circulation/stair-1000.dxf",
+      "sha256": "723e14af7cc1372ba9a388d05ec962faf92acdcdda2e16428056d481cc1e5642",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1000,
+        2000
+      ],
+      "purpose": "Schematic stair in plan",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/fixtures/basin-600.dxf",
+      "sha256": "a824be08be88eacdb87be88ab6057f6a28a357ead6b479cd64008f8994526015",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        600,
+        450
+      ],
+      "purpose": "Schematic wash basin",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/annotations/grid-cross.dxf",
+      "sha256": "bf2ba0dd627593922892fcf28098709e76b8b356f67879d4301d435dfe9b754b",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -500,
+        -500,
+        500,
+        500
+      ],
+      "purpose": "Grid intersection marker",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/sections/wall-section.dxf",
+      "sha256": "64babb8f4a88e88cddd33ca2da1fbcaf88cd0f08b9923b465b48d7cc0f372c68",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        1000,
+        200
+      ],
+      "purpose": "Conceptual wall section",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/annotations/section-marker.dxf",
+      "sha256": "4d5c20c54a0f3a485328399339f130bcc57aa727db7a0c68d3431cdc9ff9fe2d",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -100,
+        -100,
+        400,
+        100
+      ],
+      "purpose": "Conceptual section marker",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/architecture-japan/structure/column-300.dxf",
+      "sha256": "f9925101db7aa8b32f4e678a08ac927a594277bf34444633060331daad0f1a01",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        300,
+        300
+      ],
+      "purpose": "Conceptual 300 mm square column",
+      "suggested_scale_denominator": 50,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}

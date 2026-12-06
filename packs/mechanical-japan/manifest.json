@@ -1,0 +1,219 @@
+{
+  "id": "mechanical-japan",
+  "version": "0.1.0",
+  "discipline": "Mechanical design",
+  "region": "japan",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 1,
+  "standards": "Japan-oriented naming and example scale; no JIS edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "5fa2e562214657b3d33a4f8328a5cbb0b373ed540372945d45922a602ce70534",
+  "files": [
+    {
+      "path": "parts/mechanical-japan/annotations/center-cross.dxf",
+      "bytes": 390,
+      "sha256": "4f40423930d2be724ad30340cc0fc4639d1f9271aa473905fe65d0997e6c8a55"
+    },
+    {
+      "path": "parts/mechanical-japan/fasteners/bolt-head.dxf",
+      "bytes": 1065,
+      "sha256": "06df1091f3f6dd775191009fa3062e954341de76122d443747ec86a099690702"
+    },
+    {
+      "path": "parts/mechanical-japan/fasteners/washer.dxf",
+      "bytes": 367,
+      "sha256": "41aa0eb940ad742f5c87c11f8144c80ce129978dbdd2bd515cd03333f9fa1953"
+    },
+    {
+      "path": "parts/mechanical-japan/flanges/four-hole-flange.dxf",
+      "bytes": 595,
+      "sha256": "1f7ec4294ac3a4a5f63e6149b3c15cae4e10fb0815ab479eeb557ce04b8a75fd"
+    },
+    {
+      "path": "parts/mechanical-japan/holes/mounting-hole.dxf",
+      "bytes": 445,
+      "sha256": "8c9b7e74e8d98f531aa23ce1e9a8dfbaabc6b843e8949ddba03081b28c7087e1"
+    },
+    {
+      "path": "parts/mechanical-japan/holes/slot.dxf",
+      "bytes": 522,
+      "sha256": "759599dae08101e360e55674febb823030470a76d65570af2abc53ebe448f426"
+    },
+    {
+      "path": "parts/mechanical-japan/sections/section-hatch.dxf",
+      "bytes": 743,
+      "sha256": "d056ea06a3ba5cf6421871e7b48b0a86bf1da7ae7a2a09c43f6264302bf87c9d"
+    },
+    {
+      "path": "parts/mechanical-japan/shafts/shaft-section.dxf",
+      "bytes": 613,
+      "sha256": "b689f04599cbffa0e0a33a08fd5003182f1aec6bc5edf58977b1e18c3456c489"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1221,
+      "sha256": "be57fa5aa7c4831bcfae87a4b75ebdb0fb994aa35015ada9c4d9c61e7f948b60"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3862,
+      "sha256": "b592ad087fbb296535af1d9371a54bd134ce75a97220586d5559b160eab85dc3"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 871,
+      "sha256": "4a4f60dfdb8beedfab7837d66cef68f0ab90313fc61dfdda6f32e04d2aa045cf"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/mechanical-japan/fasteners/bolt-head.dxf",
+      "sha256": "06df1091f3f6dd775191009fa3062e954341de76122d443747ec86a099690702",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -12,
+        -12,
+        12,
+        12
+      ],
+      "purpose": "Conceptual hexagonal bolt head",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/holes/mounting-hole.dxf",
+      "sha256": "8c9b7e74e8d98f531aa23ce1e9a8dfbaabc6b843e8949ddba03081b28c7087e1",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -10,
+        -10,
+        10,
+        10
+      ],
+      "purpose": "Conceptual circular hole",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/shafts/shaft-section.dxf",
+      "sha256": "b689f04599cbffa0e0a33a08fd5003182f1aec6bc5edf58977b1e18c3456c489",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        -20,
+        100,
+        20
+      ],
+      "purpose": "Conceptual shaft outline",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/flanges/four-hole-flange.dxf",
+      "sha256": "1f7ec4294ac3a4a5f63e6149b3c15cae4e10fb0815ab479eeb557ce04b8a75fd",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -50,
+        -50,
+        50,
+        50
+      ],
+      "purpose": "Conceptual four-hole flange",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/annotations/center-cross.dxf",
+      "sha256": "4f40423930d2be724ad30340cc0fc4639d1f9271aa473905fe65d0997e6c8a55",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -20,
+        -20,
+        20,
+        20
+      ],
+      "purpose": "Center marker",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/sections/section-hatch.dxf",
+      "sha256": "d056ea06a3ba5cf6421871e7b48b0a86bf1da7ae7a2a09c43f6264302bf87c9d",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        60,
+        30
+      ],
+      "purpose": "Schematic section hatching",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/holes/slot.dxf",
+      "sha256": "759599dae08101e360e55674febb823030470a76d65570af2abc53ebe448f426",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        30,
+        8
+      ],
+      "purpose": "Schematic rectangular slot",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/mechanical-japan/fasteners/washer.dxf",
+      "sha256": "41aa0eb940ad742f5c87c11f8144c80ce129978dbdd2bd515cd03333f9fa1953",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -10,
+        -10,
+        10,
+        10
+      ],
+      "purpose": "Conceptual washer",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}

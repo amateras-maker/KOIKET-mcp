@@ -1,0 +1,219 @@
+{
+  "id": "computer-japan",
+  "version": "0.1.0",
+  "discipline": "Computer and electronic equipment design",
+  "region": "japan",
+  "units": "mm",
+  "origin": [
+    0,
+    0
+  ],
+  "suggested_scale_denominator": 1,
+  "standards": "Japan-oriented naming and example scale; no JIS edition is claimed or reproduced.",
+  "warning": "Original, schematic examples only. Dimensions are examples, not manufacturer specifications. Do not assume legal compliance, structural safety, electrical clearance, or standards certification. Verify all requirements with qualified professionals and authoritative sources.",
+  "provenance": "Original KOIKET conceptual examples.",
+  "content_hash": "1cd90d37e958f33d44adca5c06b16151159c6f524e3863f1a6eab27c1ebfa531",
+  "files": [
+    {
+      "path": "parts/computer-japan/connectors/connector-20x10.dxf",
+      "bytes": 829,
+      "sha256": "69cefa39bc01f4c9550bca3b408e973d0a15292e001a563e2bb0b8495960401c"
+    },
+    {
+      "path": "parts/computer-japan/enclosures/fan-outline.dxf",
+      "bytes": 662,
+      "sha256": "c156e23950b773ef32d7d58b503007bc3fa2c0f2c5a81b12083104ae1581cf0d"
+    },
+    {
+      "path": "parts/computer-japan/enclosures/vent-slot.dxf",
+      "bytes": 537,
+      "sha256": "cd47b77b10fbf604b9802817aa7d15c865d2a2f1374160c244dc18222a114611"
+    },
+    {
+      "path": "parts/computer-japan/pcb/board-100x80.dxf",
+      "bytes": 727,
+      "sha256": "bf42918223f99dfa4a16a1eded8f129393d46f8e8cd8d0dab98ffaecd80da164"
+    },
+    {
+      "path": "parts/computer-japan/pcb/component-body.dxf",
+      "bytes": 601,
+      "sha256": "dd9c9fce2171461fbda293d5f8b561e360662b5afaaf1e6113057882d2a66cb2"
+    },
+    {
+      "path": "parts/computer-japan/pcb/mounting-hole.dxf",
+      "bytes": 429,
+      "sha256": "74ece03aa47543780230f6e01015cc4e15a45c81055fe668a9597c8556999b82"
+    },
+    {
+      "path": "parts/computer-japan/racks/rack-panel.dxf",
+      "bytes": 742,
+      "sha256": "4ab78c34c95c7a1c52a8b0b1067fc0331651862b96cd0524479a72400e5d09eb"
+    },
+    {
+      "path": "parts/computer-japan/wiring/cable-bend.dxf",
+      "bytes": 462,
+      "sha256": "e1ca8d93d0f73ee3ef6dadea3c8a335fe580c618e2045f0b86773030a69b0092"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1240,
+      "sha256": "72c0c960b631789aeac6d92db5f04aa38a586ba46a5f8553beb632e77c1ee035"
+    },
+    {
+      "path": "settings.toml",
+      "bytes": 3862,
+      "sha256": "38fb479b5c6a1dfee0ccb332dac6d8b0af3a3b3a20d2df608778fd0cdbf97ebc"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 915,
+      "sha256": "1f77c2268a86be8964d683899c1ce346a07bda3ad3c2a5015926493637c8a1f3"
+    }
+  ],
+  "assets": [
+    {
+      "path": "parts/computer-japan/pcb/board-100x80.dxf",
+      "sha256": "bf42918223f99dfa4a16a1eded8f129393d46f8e8cd8d0dab98ffaecd80da164",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        100,
+        80
+      ],
+      "purpose": "Conceptual board outline",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/pcb/mounting-hole.dxf",
+      "sha256": "74ece03aa47543780230f6e01015cc4e15a45c81055fe668a9597c8556999b82",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        -5,
+        -5,
+        5,
+        5
+      ],
+      "purpose": "Conceptual board mounting hole",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/connectors/connector-20x10.dxf",
+      "sha256": "69cefa39bc01f4c9550bca3b408e973d0a15292e001a563e2bb0b8495960401c",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        20,
+        10
+      ],
+      "purpose": "Conceptual connector outline",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/enclosures/vent-slot.dxf",
+      "sha256": "cd47b77b10fbf604b9802817aa7d15c865d2a2f1374160c244dc18222a114611",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        40,
+        5
+      ],
+      "purpose": "Conceptual ventilation slot",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/racks/rack-panel.dxf",
+      "sha256": "4ab78c34c95c7a1c52a8b0b1067fc0331651862b96cd0524479a72400e5d09eb",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        480,
+        44
+      ],
+      "purpose": "Conceptual rack panel; not a certified mounting pattern",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/pcb/component-body.dxf",
+      "sha256": "dd9c9fce2171461fbda293d5f8b561e360662b5afaaf1e6113057882d2a66cb2",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        10,
+        10
+      ],
+      "purpose": "Conceptual component body",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/wiring/cable-bend.dxf",
+      "sha256": "e1ca8d93d0f73ee3ef6dadea3c8a335fe580c618e2045f0b86773030a69b0092",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "purpose": "Conceptual cable bend",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    },
+    {
+      "path": "parts/computer-japan/enclosures/fan-outline.dxf",
+      "sha256": "c156e23950b773ef32d7d58b503007bc3fa2c0f2c5a81b12083104ae1581cf0d",
+      "unit": "mm",
+      "origin": [
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "purpose": "Conceptual fan outline",
+      "suggested_scale_denominator": 1,
+      "provenance": "Original conceptual geometry authored for KOIKET; no third-party drawing or standards text."
+    }
+  ]
+}
