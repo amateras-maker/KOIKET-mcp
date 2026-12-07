@@ -8,7 +8,7 @@ KOIKET は、**JWW・JWC・DXF・SFC** と独自形式 `.koiket` を開いて保
 
 | 場所 | 内容 |
 |---|---|
-| `release/` | KOIKET 2.0.0 のインストーラー（推奨は `KOIKET_2.0.0_x64-setup.exe`。MSI もあり）とリリースノート |
+| `release/` | KOIKET 2.0.1 のインストーラー（推奨は `KOIKET_2.0.1_x64-setup.exe`。MSI もあり）とリリースノート |
 | `src/` | `koiket-mcp`（MCP サーバー）と `koiket-cli`（コマンドライン）のソース |
 | `CLI全操作マニュアル.md` | CLI / MCP マニュアル（日本語） |
 | `CLI manual.md` | CLI / MCP マニュアル（英語・全項目） |
@@ -18,7 +18,7 @@ KOIKET は、**JWW・JWC・DXF・SFC** と独自形式 `.koiket` を開いて保
 
 ## インストール
 
-1. `release/KOIKET_2.0.0_x64-setup.exe` をダウンロードして実行します（Windows 10/11 x64）。
+1. `release/KOIKET_2.0.1_x64-setup.exe` をダウンロードして実行します（Windows 10/11 x64）。
 2. Microsoft Edge WebView2 が入っていない PC では、インストール中に自動でダウンロードされます。インターネットが必要なのはこのときだけです（Windows 11 には最初から入っています）。
 3. `koiket-cli.exe` と `koiket-mcp.exe` は `koiket.exe` と同じフォルダーに入ります。Rust・Node.js・Python は不要です。
 

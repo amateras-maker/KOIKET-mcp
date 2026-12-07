@@ -8,7 +8,7 @@ This repository contains:
 
 | Path | Contents |
 |---|---|
-| `release/` | Windows installers for KOIKET 2.0.0 (`KOIKET_2.0.0_x64-setup.exe` recommended, or the MSI) and release notes |
+| `release/` | Windows installers for KOIKET 2.0.1 (`KOIKET_2.0.1_x64-setup.exe` recommended, or the MSI) and release notes |
 | `src/` | Source of `koiket-mcp` (MCP server) and `koiket-cli` (command line client) |
 | `CLI manual.md` | Full CLI / MCP manual (English) |
 | `CLI全操作マニュアル.md` | CLI / MCP manual (Japanese) |
@@ -18,7 +18,7 @@ The editor application's own source is not published here.
 
 ## Install
 
-1. Download `release/KOIKET_2.0.0_x64-setup.exe` and run it (Windows 10/11 x64).
+1. Download `release/KOIKET_2.0.1_x64-setup.exe` and run it (Windows 10/11 x64).
 2. If Microsoft Edge WebView2 is missing (rare on Windows 11), the installer downloads it; internet access is needed only then.
 3. `koiket-cli.exe` and `koiket-mcp.exe` are installed next to `koiket.exe`. No Rust, Node.js or Python is required.
 
